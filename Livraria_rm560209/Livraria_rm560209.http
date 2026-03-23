@@ -1,0 +1,6 @@
+@Livraria_rm560209_HostAddress = http://localhost:5123
+
+GET {{Livraria_rm560209_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
